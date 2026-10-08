@@ -1,0 +1,6 @@
+{
+  "name": "AI Career Mentor",
+  "description": "A modern AI-powered career mentorship application for engineering students and freshers, providing tailored analysis, career path matching, projects, roadmaps, and internship guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
